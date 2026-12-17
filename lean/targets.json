@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-083732-180D-InfiniteSimpleGroupWithoutGeneratingPair",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "13bc80825dbcd613774ba0f726ff137bbd1ca75bf2338ba0ad463f64d29c41fd",
+      "source": {
+        "revision": "615552a1e804694e1516d3bfa8d241974dfc5085",
+        "path": "README.md",
+        "sha256": "ba515d39cc6c692b19974dc12fd3d19ad110ff10bbe8f8dac8b03b35d6f6a216",
+        "authors": [
+          "F. Fournier-Facio (entry contributor)"
+        ],
+        "locator": "Kourovka Notebook Problem 21.45, canonical problem record, line 1, statement.text, version 1",
+        "prior_credit": "F. Fournier-Facio recorded this as a well-known problem in the Kourovka Notebook. The entry does not identify the first proposer. The archive credits V. S. Guba with answering J. Wiegold's earlier question under the weaker assumption of finite generation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an infinite simple group $G$ with a finite presentation such that $\\langle x,y\\rangle\\ne G$ for every $x,y\\in G$?",
+          "title": "Does any finitely presented infinite simple group need more than two generators?",
+          "value": "An example would show that even with finitely many defining relations, an infinite simple group can require more than two generators."
+        },
+        "zh": {
+          "statement": "是否存在一个有有限呈示的无限单群 $G$，使任意 $x,y\\in G$ 都满足 $\\langle x,y\\rangle\\ne G$？",
+          "title": "是否有至少需要三个生成元的有限呈示无限单群？",
+          "value": "找到这样的例子，就能说明即使要求有限呈示，无限单群也可能至少需要三个生成元。"
+        }
+      }
+    }
+  }
 }
