@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Restricting to infinite groups excludes every finite simple candidate.",
+      "clause": "existence",
+      "conclusion": "The existential witness is required to have no pair generating the whole group.",
+      "definitions": "A witness must satisfy the subsequent infinitude, simplicity and finite presentation clauses jointly.",
+      "dependencies": "The standard group and subgroup typeclasses give the meaning of the witness and generation.",
+      "hypotheses": "The problem permits selection of any group realizing the stated properties.",
+      "nonvacuity": "Thompson's group V illustrates the ambient class of infinite finitely presented simple groups.",
+      "quantifiers": "A single group type with its group structure is existentially quantified.",
+      "scope_and_credit": "The source describes the conjecture as a well-known question and identifies no first proposer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The hypothesis controls the number of relators as well as the existence of a finite generating set.",
+      "clause": "presentation",
+      "conclusion": "Both the existence of a finite presentation and the lower bound on generation are required.",
+      "definitions": "The condition means that the group has a presentation with finitely many generators and relators.",
+      "dependencies": "The Mathlib finite presentation predicate implements finite generators and finite defining relations.",
+      "hypotheses": "Finitely generated groups with no known finite presentation do not meet the stated premise.",
+      "nonvacuity": "There are infinite simple groups with finite presentations, including the cited Thompson example.",
+      "quantifiers": "Finite presentation is asserted of the same group that must lack a generating pair.",
+      "scope_and_credit": "Guba's affirmative result for finite generation leaves the stronger hypothesis of this problem open.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A finite or trivial simple group cannot witness the target under the infinitude condition.",
+      "clause": "simple",
+      "conclusion": "A witness without a generating pair must retain both restrictions.",
+      "definitions": "The infinite predicate concerns the underlying type and simplicity is the group theoretic condition.",
+      "dependencies": "Mathlib provides the infinite type predicate and the simple group condition.",
+      "hypotheses": "The intended group has no proper nontrivial normal subgroup and has infinitely many elements.",
+      "nonvacuity": "The cited simple vigorous groups include known infinite examples of the relevant ambient kind.",
+      "quantifiers": "Infinitude and simplicity both apply to the same existential group.",
+      "scope_and_credit": "The parenthetical infinite in the source is preserved explicitly in both languages and Lean.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A cyclic witness would fail because a generator paired with itself generates the whole group.",
+      "clause": "pair",
+      "conclusion": "Every such subgroup must be proper, expressing the requirement of more than two generators.",
+      "definitions": "Subgroup closure of the set consisting of the two elements is precisely the generated subgroup.",
+      "dependencies": "The top subgroup is the whole group, so inequality to top exactly excludes generating the group.",
+      "hypotheses": "The test allows equal entries and the identity as one entry.",
+      "nonvacuity": "The two-generated Thompson example meets the ambient conditions but fails this pair test.",
+      "quantifiers": "The assertion tests all ordered pairs of elements of the same selected group.",
+      "scope_and_credit": "The recent examples lacking three-halves generation still have generating pairs and do not answer this question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a39306f078f1217e3012113e7a42037efb5d201964d9b47dda784763f244c744",
+  "repository": "lean4human/L4H-20261217-083732-180D-InfiniteSimpleGroupWithoutGeneratingPair",
+  "reviewer_operation": "site-review-8pzS6ikx1p7Alag2jPNI-UuWv84nTP9hy-cZk4ZI6UI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The pinned record and Notebook paragraph 1271.1 ask for a finitely presented infinite simple group which requires more than two generators. The target asks for one group with all three properties and excludes generation by every pair. The archive credits Guba for the weaker finitely generated case. Theorem 1 of the cited vigorous groups paper establishes two-generation under its additional group-action hypotheses. The cited Camm amalgams have generating pairs.",
+  "source_digest": "ba515d39cc6c692b19974dc12fd3d19ad110ff10bbe8f8dac8b03b35d6f6a216",
+  "target_id": "proposition"
+}
